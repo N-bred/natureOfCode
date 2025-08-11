@@ -7,9 +7,7 @@ const folderRoute = path.join(chaptersFolder, path.basename(argv[2]));
 const sceneName = argv[3] + ".ts";
 
 const template = `
-import p5 from "p5";
-
-export default (p5: p5) => {
+export default (p5: P5) => {
   p5.setup = () => {
     p5.createCanvas(400, 400);
   };

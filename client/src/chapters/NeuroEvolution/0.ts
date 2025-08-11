@@ -1,6 +1,4 @@
-import p5 from "p5";
-
-export default (p5: p5) => {
+export default (p5: P5) => {
   p5.setup = () => {
     p5.createCanvas(400, 400);
   };
