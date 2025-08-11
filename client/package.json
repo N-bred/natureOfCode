@@ -4,6 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "gen:chapters": "node scripts/genChapterNames.cjs",
+    "gen:scenes": "node scripts/genSceneIndex.cjs",
+    "gen:scene": "node scripts/genScene.cjs",
+    "gen:providers": "npm run gen:chapters && npm run gen:scenes",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
@@ -16,5 +20,11 @@
     "svelte-check": "^4.3.1",
     "typescript": "~5.8.3",
     "vite": "^7.1.0"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "@types/p5": "^1.7.6",
+    "p5": "^2.0.4",
+    "tailwindcss": "^4.1.11"
   }
 }
