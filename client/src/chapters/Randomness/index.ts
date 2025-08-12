@@ -1,3 +1,4 @@
 
 import First from './0';
-export default [{name: "First", scene: First}]
+import Second from './1';
+export default [{name: "First", scene: First},{name: "Second", scene: Second}]
