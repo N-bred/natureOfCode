@@ -11,9 +11,11 @@ let currentScene: (p5: P5) => void = $derived(scenes[selectedScene.current].scen
 
 export const getScenes = () => scenes;
 export const getCurrentScene = () => currentScene;
+
 export const handleChapterSelect = (e: Event) => {
   const target = e.target as HTMLSelectElement;
   selectedChapter.current = target.selectedIndex;
+  selectedScene.current = 0;
 };
 
 export const handleSceneSelect = (e: Event) => {
