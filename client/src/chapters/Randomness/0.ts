@@ -4,7 +4,7 @@ export default (p5: P5) => {
   };
 
   p5.draw = () => {
-    p5.background(220);
-    p5.ellipse(p5.mouseX, p5.mouseY, 50, 50);
+    p5.background(100);
+    p5.ellipse(p5.mouseX, p5.mouseY, 90, 50);
   };
 };

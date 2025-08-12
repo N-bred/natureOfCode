@@ -1,11 +1,12 @@
+import { usePersistedState } from "../hooks/usePersistedState.svelte";
 import Chapters from "../providers/chapters";
 import Scenes from "../providers/scenes";
 
 export const chapters = Chapters;
 
-export const selectedChapter = $state({ current: 0 });
+export const selectedChapter = usePersistedState("p5selectedChapter", 0);
 let scenes = $derived(Scenes[selectedChapter.current]);
-export const selectedScene = $state({ current: 0 });
+export const selectedScene = usePersistedState("p5selectedScene", 0);
 let currentScene: (p5: P5) => void = $derived(scenes[selectedScene.current].scene);
 
 export const getScenes = () => scenes;
